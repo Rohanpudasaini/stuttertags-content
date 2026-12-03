@@ -2,21 +2,13 @@
   "format": "stuttertags-content",
   "version": 1,
   "banner": {
-    "image": "img/1c7e8f42ae24ae68.png",
-    "sha256": "1c7e8f42ae24ae685d85c49e22161c4e8b1e2ae6095c8ead99e7bb0b7018253c",
-    "link": "https://stuttertags.com",
+    "image": null,
+    "sha256": null,
+    "link": null,
     "background": {
-      "type": "gradient",
-      "from": "#07010c",
-      "to": "#3a0f52",
-      "angle": 90
+      "type": "default"
     }
   },
-  "promo": {
-    "text": "E2E test promo",
-    "link": "https://stuttertags.com",
-    "start": null,
-    "end": null
-  },
+  "promo": null,
   "moved_to": null
 }
