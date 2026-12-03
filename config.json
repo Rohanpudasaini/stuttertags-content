@@ -6,10 +6,7 @@
     "sha256": null,
     "link": null,
     "background": {
-      "type": "gradient",
-      "from": "#07010c",
-      "to": "#ffd9a8",
-      "angle": 90
+      "type": "default"
     }
   }
 }
